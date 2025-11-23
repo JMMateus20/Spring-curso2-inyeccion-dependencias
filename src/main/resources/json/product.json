@@ -1,0 +1,22 @@
+[
+  {
+    "id": 1,
+    "nombre": "PlayStation 5",
+    "price": 375
+  },
+  {
+    "id": 2,
+    "nombre": "Abrigo Navy largo",
+    "price": 400
+  },
+  {
+    "id": 3,
+    "nombre": "Horno pizza rojo",
+    "price": 300
+  },
+  {
+    "id": 4,
+    "nombre": "Chaqueta pluma negra",
+    "price": 612
+  }
+]
